@@ -1,0 +1,1 @@
+The Wrold wiki is accessible in [the Wrold website](https://wrold.dev/docs)
